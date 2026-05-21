@@ -911,7 +911,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
     letter-spacing:.05em;border-bottom:none;
   }
   .burger{display:flex}
-  .btn--sm.btn--gold{display:none}
+  /* keep the mobile header clean: logo + menu only */
+  .btn--sm.btn--gold,.btn--sm.btn--wa{display:none}
   .why__grid{grid-template-columns:1fr}
   .why__media{order:-1}
   .why__media>img{min-height:340px}
@@ -930,7 +931,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   .contact__cards{grid-template-columns:1fr}
   .footer__grid{grid-template-columns:1fr;gap:30px}
   .mobi-bar{display:grid}
-  .wa-float{bottom:78px;right:16px;width:54px;height:54px}
+  /* sticky bar already covers WhatsApp here — drop the floating button */
+  .wa-float{display:none}
   body{padding-bottom:54px}
   .hero{min-height:auto;padding-block:60px 84px}
   .hero__scroll{display:none}
